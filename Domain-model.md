@@ -2,7 +2,7 @@
 
 Administrator and User both use an email and password in order to login. These fields are inherited from the Person class.
 
-Administrators are assigned a group of user that they can manage. They are able to change the visibility of User Webpages and Games. They also have the authority to delete user content that has been flagged to be inappropriate. Administrators can also choose to feature games in order to have them shown on the homepage of managed users.
+Administrators are assigned a group of Users that they can manage. They are able to change the visibility of User Webpages and Games. They also have the authority to delete user content that they find to be inappropriate. Administrators can also choose to feature games in order to have them shown on the homepage of managed users.
 
 Users have the ability to create Games and personalized Webpages, which they can use to advertise themselves and their creations. They are also able to rate and play other Users' games.
 
